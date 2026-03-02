@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Poppins:wght@300;400;700&display=swap');
+
+.hero-container {
+    height: 90vh;
+    width: 100%;
+    background-color: #fffafa;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+/* Background Texture para magmukhang papel ng komiks */
+.manga-texture {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: url('https://www.transparenttextures.com/patterns/white-paper-board.png');
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.hero-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    z-index: 2;
+}
+
+.hero-text-area { flex: 1; max-width: 600px; }
+
+.hero-badge {
+    color: #ffb6c1;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    line-height: 1.1;
+    color: #2d2d2d;
+    margin-bottom: 25px;
+}
+
+.hero-title span { color: #ff69b4; font-style: italic; }
+
+.hero-subtitle {
+    font-family: 'Poppins', sans-serif;
+    color: #777;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+/* Buttons */
+.hero-btn-group { display: flex; gap: 20px; }
+.hero-btn-primary {
+    background: #ffb6c1;
+    color: white;
+    padding: 18px 35px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: 0 10px 20px rgba(255, 182, 193, 0.4);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero-btn-primary:hover { transform: translateY(-5px); background: #ff69b4; }
+
+.hero-btn-secondary {
+    background: transparent;
+    color: #ffb6c1;
+    padding: 18px 35px;
+    border: 2px solid #ffb6c1;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Book Panel Section (Right Side) */
+.hero-book-panel {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-stack-card {
+    width: 380px;
+    height: 500px;
+    border: 10px solid white;
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+    transform: rotate(3deg);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+}
+
+.main-book-img { width: 100%; height: 100%; object-fit: cover; }
+
+.book-small-card {
+    position: absolute;
+    width: 250px;
+    height: 350px;
+    border: 8px solid white;
+    bottom: -20px;
+    left: 0px;
+    transform: rotate(-8deg);
+    box-shadow: 10px 10px 40px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.book-small-card img { width: 100%; height: 100%; object-fit: cover; }
+
+.floating-price-tag {
+    position: absolute;
+    top: 20px;
+    right: -10px;
+    background: #ff69b4;
+    color: white;
+    padding: 10px 20px;
+    font-weight: 900;
+    font-size: 0.8rem;
+    transform: rotate(10deg);
+}
+
+/* Floating Animations */
+.aesthetic-sparkle { position: absolute; font-size: 2rem; animation: float 3s infinite ease-in-out; }
+.s1 { top: 20%; right: 40%; }
+.s2 { bottom: 20%; right: 10%; animation-delay: 1s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@media (max-width: 1024px) {
+    .hero-flex { flex-direction: column; text-align: center; }
+    .hero-book-panel { margin-top: 50px; transform: scale(0.8); }
+    .hero-btn-group { justify-content: center; }
+}

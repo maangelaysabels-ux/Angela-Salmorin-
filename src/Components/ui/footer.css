@@ -1,0 +1,47 @@
+.gela-footer {
+    background: #fff;
+    padding: 80px 8% 40px;
+    border-top: 1px solid #fff0f5;
+    margin-top: 100px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.footer-info h3 { font-weight: 900; font-size: 1.8rem; margin-bottom: 15px; }
+.footer-info p { color: #888; line-height: 1.6; }
+
+.footer-links h4 { font-weight: 800; color: #ffb6c1; margin-bottom: 20px; }
+.footer-links ul { list-style: none; padding: 0; }
+.footer-links li { margin-bottom: 10px; color: #666; cursor: pointer; }
+
+.newsletter-box { display: flex; gap: 10px; margin-top: 15px; }
+.newsletter-box input {
+    padding: 12px 20px;
+    border: 1px solid #ffe4e1;
+    border-radius: 50px;
+    outline: none;
+    flex: 1;
+}
+.newsletter-box button {
+    padding: 12px 25px;
+    background: #ffb6c1;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-copyright {
+    text-align: center;
+    border-top: 1px solid #fff5f5;
+    padding-top: 30px;
+    font-size: 0.8rem;
+    color: #aaa;
+    letter-spacing: 1px;
+}
